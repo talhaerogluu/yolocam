@@ -1,0 +1,1 @@
+# *Basic yolo project with face detection. Once detect any face it sends to you from telegram*

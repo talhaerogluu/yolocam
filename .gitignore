@@ -1,0 +1,7 @@
+.venv
+.venv2
+known_faces/*
+unlabeled_faces/*
+__pycache__/*
+yolov8n.pt
+.env

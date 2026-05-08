@@ -1,0 +1,6 @@
+tensorflow
+tf-keras
+ultralytics
+opencv-python
+deepface
+requests
